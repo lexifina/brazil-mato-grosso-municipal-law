@@ -1,0 +1,21 @@
+{
+ "corpus": "br/mato-grosso/municipal/acts",
+ "path": "brazil/mato-grosso/municipal/acts",
+ "acts": 2,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Mato Grosso (SAPL)",
+ "name": "Mato Grosso: municipal chambers",
+ "code": "BR-MT-MUNICIPAL",
+ "language": "pt",
+ "coverage": "2 acts, 2 dated versions from 2026-04-20 to 2026-06-12; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-04-20",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Mato Grosso (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
